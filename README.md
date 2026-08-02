@@ -298,7 +298,7 @@ Ein geführter Code-Walkthrough des privaten Projekts kann im Rahmen eines Bewer
 ## Autor
 
 **Justin Plath**  
-Softwareentwicklung mit Schwerpunkt auf anwendungsnaher Problemlösung, Zustandsverwaltung, Dateiverarbeitung und nachvollziehbarer Systemstruktur.
+Softwareentwicklung mit Schwerpunkt auf anwendungsnaher Problemlösung, strukturierter Systemarchitektur und nachvollziehbarer technischer Dokumentation.
 
 Kontakt über mein GitHub-Profil.
 
